@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400" width="500" height="400">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#064e3b" />
+      <stop offset="100%" stop-color="#047857" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="45%" r="48%">
+      <stop offset="0%" stop-color="#a3e635" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#a3e635" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="500" height="400" fill="url(#bg)" />
+  <circle cx="250" cy="185" r="170" fill="url(#glow)" />
+  <rect x="24" y="24" width="120" height="28" rx="14" fill="#ffffff" fill-opacity="0.14" />
+  <text x="84" y="43" text-anchor="middle" fill="#f8fafc" font-family="Inter,Segoe UI,sans-serif" font-size="12" font-weight="600">IronPeak</text>
+  <rect x="115" y="150" width="28" height="90" rx="8" fill="#a3e635"/>
+              <rect x="150" y="135" width="24" height="120" rx="8" fill="#a3e635" fill-opacity="0.65"/>
+              <rect x="174" y="185" width="152" height="20" rx="6" fill="#a3e635" fill-opacity="0.9"/>
+              <rect x="326" y="135" width="24" height="120" rx="8" fill="#a3e635" fill-opacity="0.65"/>
+              <rect x="357" y="150" width="28" height="90" rx="8" fill="#a3e635"/>
+  <text x="250" y="344" text-anchor="middle" fill="#ffffff" font-family="Inter,Segoe UI,sans-serif" font-size="18" font-weight="700">FlexCore Adjustable Dumbbel…</text>
+  <text x="250" y="370" text-anchor="middle" fill="#a3e635" font-family="Inter,Segoe UI,sans-serif" font-size="13" font-weight="600">NC-FO-501</text>
+</svg>

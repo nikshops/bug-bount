@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400" width="500" height="400">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#082f49" />
+      <stop offset="100%" stop-color="#0369a1" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="45%" r="48%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="500" height="400" fill="url(#bg)" />
+  <circle cx="250" cy="185" r="170" fill="url(#glow)" />
+  <rect x="24" y="24" width="120" height="28" rx="14" fill="#ffffff" fill-opacity="0.14" />
+  <text x="84" y="43" text-anchor="middle" fill="#f8fafc" font-family="Inter,Segoe UI,sans-serif" font-size="12" font-weight="600">NovaCart Labs</text>
+  <circle cx="250" cy="190" r="78" fill="#22d3ee" fill-opacity="0.18" stroke="#22d3ee" stroke-width="7"/>
+              <circle cx="250" cy="190" r="34" fill="#22d3ee" fill-opacity="0.8"/>
+              <path d="M250 90 L250 105 M250 275 L250 290 M150 190 L165 190 M335 190 L350 190" stroke="#22d3ee" stroke-width="7" stroke-linecap="round"/>
+  <text x="250" y="344" text-anchor="middle" fill="#ffffff" font-family="Inter,Segoe UI,sans-serif" font-size="18" font-weight="700">Internal Prototype — Quantu…</text>
+  <text x="250" y="370" text-anchor="middle" fill="#22d3ee" font-family="Inter,Segoe UI,sans-serif" font-size="13" font-weight="600">NC-SH-998</text>
+</svg>

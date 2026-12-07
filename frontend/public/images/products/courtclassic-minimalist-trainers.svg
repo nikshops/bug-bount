@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400" width="500" height="400">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#18181b" />
+      <stop offset="100%" stop-color="#3f3f46" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="45%" r="48%">
+      <stop offset="0%" stop-color="#fb7185" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#fb7185" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="500" height="400" fill="url(#bg)" />
+  <circle cx="250" cy="185" r="170" fill="url(#glow)" />
+  <rect x="24" y="24" width="120" height="28" rx="14" fill="#ffffff" fill-opacity="0.14" />
+  <text x="84" y="43" text-anchor="middle" fill="#f8fafc" font-family="Inter,Segoe UI,sans-serif" font-size="12" font-weight="600">UrbanCraft</text>
+  <path d="M120 240 C150 220 185 155 215 155 C235 155 245 190 285 198 C335 208 380 220 385 250 L385 275 L115 275 Z" fill="#fb7185" fill-opacity="0.24" stroke="#fb7185" stroke-width="7" stroke-linejoin="round"/>
+              <line x1="118" y1="262" x2="382" y2="262" stroke="#fb7185" stroke-width="6"/>
+  <text x="250" y="344" text-anchor="middle" fill="#ffffff" font-family="Inter,Segoe UI,sans-serif" font-size="18" font-weight="700">CourtClassic Minimalist Lea…</text>
+  <text x="250" y="370" text-anchor="middle" fill="#fb7185" font-family="Inter,Segoe UI,sans-serif" font-size="13" font-weight="600">NC-FW-303</text>
+</svg>

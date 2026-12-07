@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400" width="500" height="400">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#292524" />
+      <stop offset="100%" stop-color="#57534e" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="45%" r="48%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="500" height="400" fill="url(#bg)" />
+  <circle cx="250" cy="185" r="170" fill="url(#glow)" />
+  <rect x="24" y="24" width="120" height="28" rx="14" fill="#ffffff" fill-opacity="0.14" />
+  <text x="84" y="43" text-anchor="middle" fill="#f8fafc" font-family="Inter,Segoe UI,sans-serif" font-size="12" font-weight="600">Hearth &amp; Brew</text>
+  <rect x="165" y="120" width="170" height="150" rx="18" fill="#34d399" fill-opacity="0.2" stroke="#34d399" stroke-width="7"/>
+              <path d="M335 150 C375 150 375 230 335 230" fill="none" stroke="#34d399" stroke-width="7"/>
+              <line x1="195" y1="95" x2="195" y2="112" stroke="#34d399" stroke-width="6" stroke-linecap="round"/>
+              <line x1="250" y1="85" x2="250" y2="110" stroke="#34d399" stroke-width="6" stroke-linecap="round"/>
+              <line x1="305" y1="95" x2="305" y2="112" stroke="#34d399" stroke-width="6" stroke-linecap="round"/>
+  <text x="250" y="344" text-anchor="middle" fill="#ffffff" font-family="Inter,Segoe UI,sans-serif" font-size="18" font-weight="700">BaristaFlow Precision Pour-…</text>
+  <text x="250" y="370" text-anchor="middle" fill="#34d399" font-family="Inter,Segoe UI,sans-serif" font-size="13" font-weight="600">NC-HK-401</text>
+</svg>

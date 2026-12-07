@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400" width="500" height="400">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e3a8a" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="45%" r="48%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="500" height="400" fill="url(#bg)" />
+  <circle cx="250" cy="185" r="170" fill="url(#glow)" />
+  <rect x="24" y="24" width="120" height="28" rx="14" fill="#ffffff" fill-opacity="0.14" />
+  <text x="84" y="43" text-anchor="middle" fill="#f8fafc" font-family="Inter,Segoe UI,sans-serif" font-size="12" font-weight="600">VoltCore</text>
+  <rect x="130" y="105" width="240" height="145" rx="12" fill="none" stroke="#38bdf8" stroke-width="8"/>
+              <rect x="150" y="125" width="200" height="105" rx="4" fill="#38bdf8" fill-opacity="0.16"/>
+              <path d="M100 265 L400 265 L380 286 L120 286 Z" fill="#38bdf8" fill-opacity="0.85"/>
+  <text x="250" y="344" text-anchor="middle" fill="#ffffff" font-family="Inter,Segoe UI,sans-serif" font-size="18" font-weight="700">HyperDock 11-in-1 Thunderbo…</text>
+  <text x="250" y="370" text-anchor="middle" fill="#38bdf8" font-family="Inter,Segoe UI,sans-serif" font-size="13" font-weight="600">NC-EL-106</text>
+</svg>

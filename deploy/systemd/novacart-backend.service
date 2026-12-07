@@ -1,0 +1,20 @@
+[Unit]
+Description=NovaCart E-Commerce Training API (Node.js / Express)
+After=network.target redis-server.service
+
+[Service]
+Type=simple
+User=www-data
+Group=www-data
+WorkingDirectory=/var/www/novacart/backend
+Environment=NODE_ENV=production
+EnvironmentFile=/var/www/novacart/backend/.env
+ExecStart=/usr/bin/node /var/www/novacart/backend/src/server.js
+Restart=on-failure
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=novacart-api
+
+[Install]
+WantedBy=multi-user.target

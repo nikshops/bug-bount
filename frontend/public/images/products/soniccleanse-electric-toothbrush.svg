@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400" width="500" height="400">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4c0519" />
+      <stop offset="100%" stop-color="#881337" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="45%" r="48%">
+      <stop offset="0%" stop-color="#f472b6" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#f472b6" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="500" height="400" fill="url(#bg)" />
+  <circle cx="250" cy="185" r="170" fill="url(#glow)" />
+  <rect x="24" y="24" width="120" height="28" rx="14" fill="#ffffff" fill-opacity="0.14" />
+  <text x="84" y="43" text-anchor="middle" fill="#f8fafc" font-family="Inter,Segoe UI,sans-serif" font-size="12" font-weight="600">Botanica Lab</text>
+  <rect x="215" y="95" width="70" height="36" rx="8" fill="#f472b6" fill-opacity="0.75"/>
+              <rect x="180" y="135" width="140" height="155" rx="28" fill="#f472b6" fill-opacity="0.22" stroke="#f472b6" stroke-width="7"/>
+              <circle cx="250" cy="212" r="32" fill="none" stroke="#f472b6" stroke-width="5"/>
+  <text x="250" y="344" text-anchor="middle" fill="#ffffff" font-family="Inter,Segoe UI,sans-serif" font-size="18" font-weight="700">SonicCleanse Smart Electric…</text>
+  <text x="250" y="370" text-anchor="middle" fill="#f472b6" font-family="Inter,Segoe UI,sans-serif" font-size="13" font-weight="600">NC-BP-803</text>
+</svg>

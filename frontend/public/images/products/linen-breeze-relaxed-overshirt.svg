@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400" width="500" height="400">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1f2937" />
+      <stop offset="100%" stop-color="#4b5563" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="45%" r="48%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="500" height="400" fill="url(#bg)" />
+  <circle cx="250" cy="185" r="170" fill="url(#glow)" />
+  <rect x="24" y="24" width="120" height="28" rx="14" fill="#ffffff" fill-opacity="0.14" />
+  <text x="84" y="43" text-anchor="middle" fill="#f8fafc" font-family="Inter,Segoe UI,sans-serif" font-size="12" font-weight="600">Forma Studio</text>
+  <path d="M190 95 L225 115 C240 123 260 123 275 115 L310 95 L365 135 L335 180 L310 165 L310 290 L190 290 L190 165 L165 180 L135 135 Z" fill="#f59e0b" fill-opacity="0.22" stroke="#f59e0b" stroke-width="7" stroke-linejoin="round"/>
+  <text x="250" y="344" text-anchor="middle" fill="#ffffff" font-family="Inter,Segoe UI,sans-serif" font-size="18" font-weight="700">Linen Breeze Relaxed Oversh…</text>
+  <text x="250" y="370" text-anchor="middle" fill="#f59e0b" font-family="Inter,Segoe UI,sans-serif" font-size="13" font-weight="600">NC-AP-205</text>
+</svg>
